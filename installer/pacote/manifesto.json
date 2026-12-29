@@ -1,0 +1,59 @@
+{
+ "mod": "Metal Max 2 Reloaded Upgraded",
+ "versao": "1.0.0",
+ "jogo": "Metal Max 2 Reloaded",
+ "codigo": "TMXJ",
+ "versoes": {
+  "JP": {
+   "original": {
+    "bytes": 67108864,
+    "sha256": "72bc78befd3005901fce222ab10d30171ef0757ed87f05509a16b78823f1c528",
+    "crc32": "4416E3EC"
+   },
+   "resultado": {
+    "bytes": 68763090,
+    "sha256": "61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698",
+    "crc32": "25DBBF38"
+   },
+   "patch": {
+    "nome": "METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps",
+    "bytes": 984396,
+    "sha256": "c10e8d78f4d93ef6bcff29a0e12b0cf55e83797ba053a608670af47d319c0b7b"
+   }
+  },
+  "ENG": {
+   "original": {
+    "bytes": 69011968,
+    "sha256": "ec19e439fa3734a4cc9ef7defb2c7298e39e4f5525ae426e62a8342866c18047",
+    "crc32": "5D1A9686"
+   },
+   "resultado": {
+    "bytes": 70658610,
+    "sha256": "4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86",
+    "crc32": "9B25EABA"
+   },
+   "patch": {
+    "nome": "METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps",
+    "bytes": 132049,
+    "sha256": "01b1d4d4ff410577bc92bab30bb13bb780278e15829c385d767b43160ac52548"
+   }
+  },
+  "BR": {
+   "original": {
+    "bytes": 67223672,
+    "sha256": "5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e",
+    "crc32": "D3CAF715"
+   },
+   "resultado": {
+    "bytes": 68745266,
+    "sha256": "3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a",
+    "crc32": "D84EEF3D"
+   },
+   "patch": {
+    "nome": "METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps",
+    "bytes": 924586,
+    "sha256": "998d4b6bf289a823bad378018189879ad8c5e32b712545649b89e38b2c665121"
+   }
+  }
+ }
+}
