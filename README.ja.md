@@ -8,7 +8,12 @@
 
 ## ダウンロード
 
-**[Windows用インストーラーをダウンロード](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest/download/METAL_MAX_2_RELOADED_UPGRADED_Installer.exe)**（15 MB） · [すべてのファイル](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest)
+次の2つの方法から、どちらかを選んでください。
+
+- **インストーラーを使う（Windows、おすすめ）:** [インストーラーをダウンロード](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest/download/METAL_MAX_2_RELOADED_UPGRADED_Installer.exe)（15 MB）。ROMを判別して対応するパッチを適用し、エミュレータの設定もできます。
+- **パッチのみ、インストーラーなし（すべての環境）:** [3つのパッチをまとめてダウンロード](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest/download/METAL_MAX_2_RELOADED_UPGRADED_Patches.zip)（1.6 MB）。または、お使いのROMに合うものだけ: [日本語版](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps) · [英語版](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps) · [ブラジル・ポルトガル語版](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps)。[適用方法](#パッチのみインストーラーなし)
+
+[すべてのファイル](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest)
 
 ![インストーラーの画面](images/installer-ja.png)
 
@@ -39,7 +44,7 @@
 
 ![ブレードトゥースに変身したドラムカン](images/bladetooth.jpg)
 
-## インストール
+## インストーラーを使う場合
 
 64ビット版のWindowsと、ご自身のROMが必要です。**ゲーム本体は含まれていません。**
 
@@ -51,7 +56,7 @@
 
 元のROMは変更されません。デジタル署名がないため、Windowsが警告を表示することがあります。公開している[SHA-256](SHA256.txt)とファイルを照合できます。
 
-### 対応しているROM
+## 対応しているROM
 
 ファイル名は関係ありません。内容が次のどれかと完全に一致する必要があります。
 
@@ -61,15 +66,22 @@
 | 英語版（Metal Dreamers v1.0） | 69,011,968 | `5D1A9686` | `ec19e439fa3734a4cc9ef7defb2c7298e39e4f5525ae426e62a8342866c18047` |
 | ブラジル・ポルトガル語版（[Kernell Tozi v1.0.0](https://github.com/KernellTozi/metal-max-2-reloaded-pt-br)） | 67,223,672 | `D3CAF715` | `5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e` |
 
-### Windows以外の場合
+## パッチのみ（インストーラーなし）
 
-[ダウンロードページ](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest)に、BPS形式のパッチもあります。Flipsなどで、お使いのROMに合うものを適用してください。
+インストーラーと同じパッチを、BPS形式で配布しています。
+
+1. お使いのROMに合うパッチをダウンロードします。
+2. BPS対応のツールを開きます。ブラウザで使える[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)か、Windows・Linux用の[Flips](https://github.com/Alcaro/Flips/releases)がおすすめです。
+3. ROM（`.nds`）とパッチ（`.bps`）を選んで適用し、新しい `.nds` ファイルとして保存します。元のROMは残しておいてください。
+4. 新しいファイルをエミュレータで開きます。[melonDS](https://melonds.kuribo64.net/)をおすすめします。
+
+ROMが合わないと表示された場合は、[対応しているROM](#対応しているrom)と照合してください。警告を無視して適用すると、ゲームが正しく動きません。
 
 | パッチ | 適用するROM | 適用後のSHA-256 |
 | --- | --- | --- |
-| `METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps` | 日本語版 | `61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698` |
-| `METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps` | 英語版 | `4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86` |
-| `METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps` | ブラジル・ポルトガル語版 | `3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps) | 日本語版 | `61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps) | 英語版 | `4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps) | ブラジル・ポルトガル語版 | `3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a` |
 
 ## 注意点
 

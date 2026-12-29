@@ -8,7 +8,12 @@ Unofficial gameplay mod for **Metal Max 2: Reloaded** (Nintendo DS). It works wi
 
 ## Download
 
-**[Download the installer for Windows](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest/download/METAL_MAX_2_RELOADED_UPGRADED_Installer.exe)** (15 MB) · [All files](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest)
+There are two ways to use the mod. Choose one:
+
+- **With the installer (Windows, recommended):** [download the installer](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest/download/METAL_MAX_2_RELOADED_UPGRADED_Installer.exe) (15 MB). It detects your ROM, applies the right patch and can set up the emulator.
+- **Patch only, without the installer (any system):** [download the three patches](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest/download/METAL_MAX_2_RELOADED_UPGRADED_Patches.zip) (1.6 MB), or just the one for your ROM: [Japanese](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps) · [English](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps) · [Brazilian Portuguese](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps). [How to apply](#patch-only-without-the-installer)
+
+[All files](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest)
 
 ![Installer window](images/installer-en.png)
 
@@ -39,7 +44,7 @@ Unofficial gameplay mod for **Metal Max 2: Reloaded** (Nintendo DS). It works wi
 
 ![Drumcan transformed into Bladetooth](images/bladetooth.jpg)
 
-## Installation
+## With the installer
 
 You need 64-bit Windows and your own ROM. **The game is not included.**
 
@@ -53,7 +58,7 @@ To play in Brazilian Portuguese, the ROM must have our [PT-BR translation v1.0](
 
 Your ROM is never changed. Windows may warn that the program is unknown, because it has no digital signature. You can compare the file with the published [SHA-256](SHA256.txt).
 
-### Supported ROMs
+## Supported ROMs
 
 The file name does not matter. The content must be exactly one of these:
 
@@ -63,15 +68,22 @@ The file name does not matter. The content must be exactly one of these:
 | English, Metal Dreamers v1.0 | 69,011,968 | `5D1A9686` | `ec19e439fa3734a4cc9ef7defb2c7298e39e4f5525ae426e62a8342866c18047` |
 | Brazilian Portuguese, [Kernell Tozi v1.0.0](https://github.com/KernellTozi/metal-max-2-reloaded-pt-br) | 67,223,672 | `D3CAF715` | `5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e` |
 
-### Other systems
+## Patch only, without the installer
 
-The [download page](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/latest) also has the patches in BPS format, for a patcher such as Flips. Use the one that matches your ROM:
+The patches are the same ones the installer uses, in BPS format.
+
+1. Download the patch that matches your ROM.
+2. Open a BPS patcher: [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), in the browser, or [Flips](https://github.com/Alcaro/Flips/releases), for Windows and Linux.
+3. Select your ROM (`.nds`) and the patch (`.bps`), apply it and save the result as a new `.nds` file. Keep your original ROM.
+4. Open the new file in your emulator. We recommend [melonDS](https://melonds.kuribo64.net/).
+
+If the patcher says that the ROM does not match, compare it with the [supported ROMs](#supported-roms). Do not ignore the warning: the game would not work.
 
 | Patch | Apply to | SHA-256 of the result |
 | --- | --- | --- |
-| `METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps` | Japanese | `61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698` |
-| `METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps` | English | `4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86` |
-| `METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps` | Brazilian Portuguese | `3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps) | Japanese | `61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps) | English | `4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps) | Brazilian Portuguese | `3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a` |
 
 ## Good to know
 
