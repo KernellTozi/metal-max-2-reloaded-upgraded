@@ -100,6 +100,9 @@ TEXTS = {
     'bad_version': ('This is Metal Max 2 Reloaded, but not one of the three supported versions: the file was modified, trimmed, or is another version of a translation.',
                     'メタルマックス2:リローデッドですが、対応している3つのバージョンではありません。改造・トリミングされているか、翻訳の別バージョンです。',
                     'É Metal Max 2 Reloaded, mas não é uma das três versões aceitas: o arquivo foi modificado, cortado ou é outra versão de uma tradução.'),
+    'bad_old_br': ('This is the first release of the Brazilian Portuguese translation v1.0. Download the translation again, update your ROM and select it here.',
+                   'ブラジル・ポルトガル語版 v1.0 の初回公開版です。翻訳をもう一度ダウンロードしてROMを更新し、ここで選択してください。',
+                   'Esta é a primeira edição da tradução PT-BR v1.0, que foi corrigida. Baixe a tradução de novo, atualize a sua ROM e selecione-a aqui.'),
     'bad_game': ('This file is not a Metal Max 2 Reloaded ROM.', 'メタルマックス2:リローデッドのROMではありません。', 'Este arquivo não é uma ROM de Metal Max 2 Reloaded.'),
 
     'missing': ('The mod files are missing. Download the complete installer again.', 'MODのファイルが見つかりません。インストーラーをもう一度ダウンロードしてください。',

@@ -64,7 +64,7 @@
 | --- | --- | --- | --- |
 | 日本語版（オリジナル） | 67,108,864 | `4416E3EC` | `72bc78befd3005901fce222ab10d30171ef0757ed87f05509a16b78823f1c528` |
 | 英語版（Metal Dreamers v1.0） | 69,011,968 | `5D1A9686` | `ec19e439fa3734a4cc9ef7defb2c7298e39e4f5525ae426e62a8342866c18047` |
-| ブラジル・ポルトガル語版（[Kernell Tozi v1.0.0](https://github.com/KernellTozi/metal-max-2-reloaded-pt-br)） | 67,223,672 | `D3CAF715` | `5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e` |
+| ブラジル・ポルトガル語版（[Kernell Tozi v1.0.0](https://github.com/KernellTozi/metal-max-2-reloaded-pt-br)） | 67,223,672 | `634892C2` | `9a4d92eb3f20d58f29aae080def1f3501c45a52e48c05740121ef1d199847057` |
 
 ## パッチのみ（インストーラーなし）
 
@@ -80,8 +80,8 @@ ROMが合わないと表示された場合は、[対応しているROM](#対応�
 | パッチ | 適用するROM | 適用後のSHA-256 |
 | --- | --- | --- |
 | [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_JP.bps) | 日本語版 | `61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698` |
-| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps) | 英語版 | `4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86` |
-| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps) | ブラジル・ポルトガル語版 | `3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps) | 英語版 | `3d484cf0553440aa2ae090dd47251d204169990f13e023690f47594df71e9f02` |
+| [`METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps`](https://github.com/KernellTozi/metal-max-2-reloaded-upgraded/releases/download/v1.0.0/METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps) | ブラジル・ポルトガル語版 | `f7814275aaf5248b3523ece2002b5bdfada3822d0fe6b7058d774f6d85f2b457` |
 
 ## 注意点
 

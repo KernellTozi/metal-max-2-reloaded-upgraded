@@ -532,7 +532,7 @@ class Window:
             self.show_note('found_' + self.version, NAVY)
         elif state == 'invalid':
             self.show_note(detail[0], ERROR, detail[1])
-            if detail[0] in ('bad_version', 'bad_game', 'bad_modded'):
+            if detail[0] in ('bad_version', 'bad_game', 'bad_modded', 'bad_old_br'):
                 self.more.pack(side='right', padx=(8, 0), before=self.note)
         else:
             self.show_note(None)

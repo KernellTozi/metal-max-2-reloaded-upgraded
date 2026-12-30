@@ -22,8 +22,13 @@ GAME_CODE = b'TMXJ'
 MAX_SIZE = 256 << 20                                         # maior que qualquer cartucho do console: não vale a pena ler
 RELEASES = {                                                 # jogos já publicados -> (versão do mod, versão da ROM); a atual também entra
     '61af440ccaa6883fecf96af08c391eea6df99482e43fcdb25aaf73bd3d2f5698': ('1.0.0', 'JP'),
-    '4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86': ('1.0.0', 'ENG'),
-    '3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a': ('1.0.0', 'BR'),
+    '4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86': ('1.0.0 (2026-12-29)', 'ENG'),    # saiu com "Drumca"; trocada sem mudar o número
+    '3d484cf0553440aa2ae090dd47251d204169990f13e023690f47594df71e9f02': ('1.0.0', 'ENG'),
+    '3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a': ('1.0.0 (2026-12-29)', 'BR'),     # nomes grandes demais no teletransporte
+    'f7814275aaf5248b3523ece2002b5bdfada3822d0fe6b7058d774f6d85f2b457': ('1.0.0', 'BR'),
+}
+OLD_SOURCES = {                                              # ROMs que já serviram de base e foram trocadas por outra de mesmo número -> aviso
+    '5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e': 'bad_old_br',
 }
 CURRENT, UNKNOWN, UNREADABLE = 'current', 'unknown', 'unreadable'    # respostas de inspect(), além do número de uma versão anterior
 
@@ -105,6 +110,8 @@ def detect(path, manifest, check=noop, progress=noop):
             raise Problem('bad_modded')
     if digest in RELEASES:
         raise Problem('bad_modded')
+    if digest in OLD_SOURCES:
+        raise Problem(OLD_SOURCES[digest])
     raise Problem('bad_version' if header[12:16] == GAME_CODE else 'bad_game')
 
 

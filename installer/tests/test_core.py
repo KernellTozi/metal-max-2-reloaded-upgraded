@@ -196,6 +196,8 @@ class InstallTests(unittest.TestCase):
         self.refuses('bad_version')
         with mock.dict(core.RELEASES, {digest: ('0.9.0', 'JP')}):
             self.refuses('bad_modded')
+        with mock.dict(core.OLD_SOURCES, {digest: 'bad_old_br'}):
+            self.refuses('bad_old_br')
 
     def test_wrong_kind_and_missing(self):
         self.rom = self.rom.rename(self.root / 'rom.zip')
@@ -464,8 +466,11 @@ class PublishedTests(unittest.TestCase):
         self.assertEqual(manifest['versao'], gui.VERSION)
         for version, card in manifest['versoes'].items():
             self.assertEqual(core.RELEASES[card['resultado']['sha256']], (gui.VERSION, version))
-        self.assertEqual({release for release, _ in core.RELEASES.values()}, set(NEWS))
-        self.assertEqual(len(core.RELEASES), 3 * len(NEWS))
+        numbered = [release for release, _ in core.RELEASES.values() if ' ' not in release]    # com data: arquivo trocado sem mudar o número
+        self.assertEqual(set(numbered), set(NEWS))
+        self.assertEqual(len(numbered), 3 * len(NEWS))
+        for digest, (release, version) in core.RELEASES.items():
+            self.assertTrue(' ' not in release or digest != manifest['versoes'][version]['resultado']['sha256'])
 
     def test_news_have_the_three_languages(self):
         japanese = re.compile('[\u3040-\u30ff\u4e00-\u9fff]')

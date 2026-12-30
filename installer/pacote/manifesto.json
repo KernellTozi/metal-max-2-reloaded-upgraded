@@ -29,30 +29,30 @@
    },
    "resultado": {
     "bytes": 70658610,
-    "sha256": "4c590e20d5eb7cb5fe963226a832026fab885ad133d7587b2032da4196f16c86",
-    "crc32": "9B25EABA"
+    "sha256": "3d484cf0553440aa2ae090dd47251d204169990f13e023690f47594df71e9f02",
+    "crc32": "994609E9"
    },
    "patch": {
     "nome": "METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_ENG.bps",
-    "bytes": 132049,
-    "sha256": "01b1d4d4ff410577bc92bab30bb13bb780278e15829c385d767b43160ac52548"
+    "bytes": 133923,
+    "sha256": "cef042aa7226fdb3fc416bd387520574591935dfaa2d2514ebbe4c2c555aba24"
    }
   },
   "BR": {
    "original": {
     "bytes": 67223672,
-    "sha256": "5030aaa8141c6a71e5ef400698d018fd604f9a2423358f26df5a0cce0c82bb8e",
-    "crc32": "D3CAF715"
+    "sha256": "9a4d92eb3f20d58f29aae080def1f3501c45a52e48c05740121ef1d199847057",
+    "crc32": "634892C2"
    },
    "resultado": {
     "bytes": 68745266,
-    "sha256": "3cbb898e9e991c3ecca9782fba313893dc0dc82e1ca9d08daf29d3b0902ebb4a",
-    "crc32": "D84EEF3D"
+    "sha256": "f7814275aaf5248b3523ece2002b5bdfada3822d0fe6b7058d774f6d85f2b457",
+    "crc32": "2D10A730"
    },
    "patch": {
     "nome": "METAL_MAX_2_RELOADED_UPGRADED_v1.0.0_BR.bps",
-    "bytes": 924586,
-    "sha256": "998d4b6bf289a823bad378018189879ad8c5e32b712545649b89e38b2c665121"
+    "bytes": 924539,
+    "sha256": "3c8866ca7ea5b8f00e5b9f37a79e6cb4e6eaa4bd4c1b15e70a25e3e57820f640"
    }
   }
  }
